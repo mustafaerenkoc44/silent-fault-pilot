@@ -1,0 +1,434 @@
+[
+ {
+  "id": "none",
+  "rc": 0,
+  "fail": [],
+  "tail": [
+   "96 passed, 2409 warnings in 14.79s"
+  ],
+  "headline": {
+   "gini": 0.2581130824882791,
+   "wcg_share": 0.20949899642006561,
+   "spatial_polarization": 1.1294434617185656,
+   "spatial_p": 0.103,
+   "theil": 0.10660832349588023,
+   "theil_between": 0.036358718879680466,
+   "theil_p": 0.028,
+   "atkinson": 0.05167516026049024,
+   "wolfson": 0.13617347834498972,
+   "palma": 0.8657877465192597,
+   "schutz": 0.1950429517233115,
+   "S": 0.8518518518518519,
+   "S_p": 0.502
+  },
+  "sec": 29
+ },
+ {
+  "id": "gini_unsorted",
+  "rc": 1,
+  "fail": [
+   "FAILED inequality/gini.py::inequality.gini.Gini_Spatial"
+  ],
+  "tail": [
+   "1 failed, 2 passed in 10.98s"
+  ],
+  "headline": {
+   "gini": -0.10464483381015863,
+   "wcg_share": -0.1532589198783721,
+   "spatial_polarization": -0.8262439819024249,
+   "spatial_p": 0.103,
+   "theil": 0.10660832349588023,
+   "theil_between": 0.036358718879680466,
+   "theil_p": 0.028,
+   "atkinson": 0.05167516026049024,
+   "wolfson": 0.5700275479749485,
+   "palma": 0.8657877465192597,
+   "schutz": 0.1950429517233115,
+   "S": 0.8518518518518519,
+   "S_p": 0.502
+  },
+  "sec": 25
+ },
+ {
+  "id": "spatial_pairs_denominator",
+  "rc": 1,
+  "fail": [
+   "FAILED inequality/tests/test_gini.py::TestGini::test_spatial_graph_isolate - ..."
+  ],
+  "tail": [
+   "1 failed, 18 passed in 11.44s"
+  ],
+  "headline": {
+   "gini": 0.2581130824882791,
+   "wcg_share": 0.20949899642006561,
+   "spatial_polarization": 1.0852598544141718,
+   "spatial_p": 0.103,
+   "theil": 0.10660832349588023,
+   "theil_between": 0.036358718879680466,
+   "theil_p": 0.028,
+   "atkinson": 0.05167516026049024,
+   "wolfson": 0.13617347834498972,
+   "palma": 0.8657877465192597,
+   "schutz": 0.1950429517233115,
+   "S": 0.8518518518518519,
+   "S_p": 0.502
+  },
+  "sec": 25
+ },
+ {
+  "id": "spatial_links_counted_twice",
+  "rc": 1,
+  "fail": [
+   "FAILED inequality/tests/test_gini.py::TestGini::test_spatial_graph_isolate - ..."
+  ],
+  "tail": [
+   "1 failed, 18 passed in 11.53s"
+  ],
+  "headline": {
+   "gini": 0.2581130824882791,
+   "wcg_share": 0.20949899642006561,
+   "spatial_polarization": 3.0611812445199744,
+   "spatial_p": 0.103,
+   "theil": 0.10660832349588023,
+   "theil_between": 0.036358718879680466,
+   "theil_p": 0.028,
+   "atkinson": 0.05167516026049024,
+   "wolfson": 0.13617347834498972,
+   "palma": 0.8657877465192597,
+   "schutz": 0.1950429517233115,
+   "S": 0.8518518518518519,
+   "S_p": 0.502
+  },
+  "sec": 26
+ },
+ {
+  "id": "spatial_zero_weight_links",
+  "rc": 0,
+  "fail": [],
+  "tail": [
+   "96 passed, 2409 warnings in 13.66s"
+  ],
+  "headline": {
+   "gini": 0.2581130824882791,
+   "wcg_share": 0.20949899642006561,
+   "spatial_polarization": 1.1294434617185656,
+   "spatial_p": 0.103,
+   "theil": 0.10660832349588023,
+   "theil_between": 0.036358718879680466,
+   "theil_p": 0.028,
+   "atkinson": 0.05167516026049024,
+   "wolfson": 0.13617347834498972,
+   "palma": 0.8657877465192597,
+   "schutz": 0.1950429517233115,
+   "S": 0.8518518518518519,
+   "S_p": 0.502
+  },
+  "sec": 27
+ },
+ {
+  "id": "spatial_p_uncorrected",
+  "rc": 1,
+  "fail": [
+   "FAILED inequality/gini.py::inequality.gini.Gini_Spatial"
+  ],
+  "tail": [
+   "1 failed, 2 passed in 10.39s"
+  ],
+  "headline": {
+   "gini": 0.2581130824882791,
+   "wcg_share": 0.20949899642006561,
+   "spatial_polarization": 1.1294434617185656,
+   "spatial_p": 0.1021021021021021,
+   "theil": 0.10660832349588023,
+   "theil_between": 0.036358718879680466,
+   "theil_p": 0.028,
+   "atkinson": 0.05167516026049024,
+   "wolfson": 0.13617347834498972,
+   "palma": 0.8657877465192597,
+   "schutz": 0.1950429517233115,
+   "S": 0.8518518518518519,
+   "S_p": 0.502
+  },
+  "sec": 23
+ },
+ {
+  "id": "theil_wrong_n",
+  "rc": 1,
+  "fail": [
+   "FAILED inequality/tests/test_theil.py::TestTheil::test___init__ - AssertionEr..."
+  ],
+  "tail": [
+   "1 failed, 67 passed, 1 warning in 13.47s"
+  ],
+  "headline": {
+   "gini": 0.2581130824882791,
+   "wcg_share": 0.20949899642006561,
+   "spatial_polarization": 1.1294434617185656,
+   "spatial_p": 0.103,
+   "theil": 0.07485962518129992,
+   "theil_between": 0.036358718879680466,
+   "theil_p": 0.028,
+   "atkinson": 0.05167516026049024,
+   "wolfson": 0.13617347834498972,
+   "palma": 0.8657877465192597,
+   "schutz": 0.1950429517233115,
+   "S": 0.8518518518518519,
+   "S_p": 0.502
+  },
+  "sec": 26
+ },
+ {
+  "id": "theil_zero_imputed_one",
+  "rc": 1,
+  "fail": [
+   "FAILED inequality/tests/test_theil.py::TestTheilD::test___init__ - AssertionE..."
+  ],
+  "tail": [
+   "1 failed, 68 passed, 4 warnings in 13.35s"
+  ],
+  "headline": {
+   "gini": 0.2581130824882791,
+   "wcg_share": 0.20949899642006561,
+   "spatial_polarization": 1.1294434617185656,
+   "spatial_p": 0.103,
+   "theil": 0.10660832349588023,
+   "theil_between": 0.036358718879680466,
+   "theil_p": 0.028,
+   "atkinson": 0.05167516026049024,
+   "wolfson": 0.13617347834498972,
+   "palma": 0.8657877465192597,
+   "schutz": 0.1950429517233115,
+   "S": 0.8518518518518519,
+   "S_p": 0.502
+  },
+  "sec": 26
+ },
+ {
+  "id": "theil_group_size_ignored",
+  "rc": 1,
+  "fail": [
+   "FAILED inequality/tests/test_theil.py::TestTheilD::test___init__ - AssertionE..."
+  ],
+  "tail": [
+   "1 failed, 68 passed, 2 warnings in 14.41s"
+  ],
+  "headline": {
+   "gini": 0.2581130824882791,
+   "wcg_share": 0.20949899642006561,
+   "spatial_polarization": 1.1294434617185656,
+   "spatial_p": 0.103,
+   "theil": 0.10660832349588023,
+   "theil_between": 0.04189837107381234,
+   "theil_p": 0.98,
+   "atkinson": 0.05167516026049024,
+   "wolfson": 0.13617347834498972,
+   "palma": 0.8657877465192597,
+   "schutz": 0.1950429517233115,
+   "S": 0.8518518518518519,
+   "S_p": 0.502
+  },
+  "sec": 27
+ },
+ {
+  "id": "theil_p_denominator",
+  "rc": 1,
+  "fail": [
+   "FAILED inequality/tests/test_theil.py::TestTheilDSim::test___init__ - Asserti..."
+  ],
+  "tail": [
+   "1 failed, 69 passed, 1004 warnings in 14.69s"
+  ],
+  "headline": {
+   "gini": 0.2581130824882791,
+   "wcg_share": 0.20949899642006561,
+   "spatial_polarization": 1.1294434617185656,
+   "spatial_p": 0.103,
+   "theil": 0.10660832349588023,
+   "theil_between": 0.036358718879680466,
+   "theil_p": 0.028028028028028028,
+   "atkinson": 0.05167516026049024,
+   "wolfson": 0.13617347834498972,
+   "palma": 0.8657877465192597,
+   "schutz": 0.1950429517233115,
+   "S": 0.8518518518518519,
+   "S_p": 0.502
+  },
+  "sec": 28
+ },
+ {
+  "id": "atkinson_median",
+  "rc": 1,
+  "fail": [
+   "FAILED inequality/tests/test_atkinson.py::test_integer_incomes_with_integer_aversion[2]"
+  ],
+  "tail": [
+   "1 failed, 8 passed in 11.09s"
+  ],
+  "headline": {
+   "gini": 0.2581130824882791,
+   "wcg_share": 0.20949899642006561,
+   "spatial_polarization": 1.1294434617185656,
+   "spatial_p": 0.103,
+   "theil": 0.10660832349588023,
+   "theil_between": 0.036358718879680466,
+   "theil_p": 0.028,
+   "atkinson": -0.13418501035186536,
+   "wolfson": 0.13617347834498972,
+   "palma": 0.8657877465192597,
+   "schutz": 0.1950429517233115,
+   "S": 0.8518518518518519,
+   "S_p": 0.502
+  },
+  "sec": 24
+ },
+ {
+  "id": "lorenz_unsorted",
+  "rc": 1,
+  "fail": [
+   "FAILED inequality/tests/test_palma.py::test_order_and_scale_invariant - asser..."
+  ],
+  "tail": [
+   "1 failed, 39 passed, 1 warning in 11.54s"
+  ],
+  "headline": {
+   "gini": 0.2581130824882791,
+   "wcg_share": 0.20949899642006561,
+   "spatial_polarization": 1.1294434617185656,
+   "spatial_p": 0.103,
+   "theil": 0.10660832349588023,
+   "theil_between": 0.036358718879680466,
+   "theil_p": 0.028,
+   "atkinson": 0.05167516026049024,
+   "wolfson": -0.4397838708868378,
+   "palma": 0.13569074346364657,
+   "schutz": 0.1950429517233115,
+   "S": 0.8518518518518519,
+   "S_p": 0.502
+  },
+  "sec": 25
+ },
+ {
+  "id": "wolfson_ratio_inverted",
+  "rc": 1,
+  "fail": [
+   "FAILED inequality/tests/test_interface.py::test_wolfson_with_array - assert n..."
+  ],
+  "tail": [
+   "1 failed, 27 passed, 1 warning in 10.28s"
+  ],
+  "headline": {
+   "gini": 0.2581130824882791,
+   "wcg_share": 0.20949899642006561,
+   "spatial_polarization": 1.1294434617185656,
+   "spatial_p": 0.103,
+   "theil": 0.10660832349588023,
+   "theil_between": 0.036358718879680466,
+   "theil_p": 0.028,
+   "atkinson": 0.05167516026049024,
+   "wolfson": 0.09520044470876382,
+   "palma": 0.8657877465192597,
+   "schutz": 0.1950429517233115,
+   "S": 0.8518518518518519,
+   "S_p": 0.502
+  },
+  "sec": 23
+ },
+ {
+  "id": "palma_wrong_cut",
+  "rc": 1,
+  "fail": [
+   "FAILED inequality/palma.py::inequality.palma.palma"
+  ],
+  "tail": [
+   "1 failed, 3 passed in 9.83s"
+  ],
+  "headline": {
+   "gini": 0.2581130824882791,
+   "wcg_share": 0.20949899642006561,
+   "spatial_polarization": 1.1294434617185656,
+   "spatial_p": 0.103,
+   "theil": 0.10660832349588023,
+   "theil_between": 0.036358718879680466,
+   "theil_p": 0.028,
+   "atkinson": 0.05167516026049024,
+   "wolfson": 0.13617347834498972,
+   "palma": 1.494886417943734,
+   "schutz": 0.1950429517233115,
+   "S": 0.8518518518518519,
+   "S_p": 0.502
+  },
+  "sec": 22
+ },
+ {
+  "id": "polarization_missing_in_denominator",
+  "rc": 0,
+  "fail": [],
+  "tail": [
+   "96 passed, 2409 warnings in 11.39s"
+  ],
+  "headline": {
+   "gini": 0.2581130824882791,
+   "wcg_share": 0.20949899642006561,
+   "spatial_polarization": 1.1294434617185656,
+   "spatial_p": 0.103,
+   "theil": 0.10660832349588023,
+   "theil_between": 0.036358718879680466,
+   "theil_p": 0.028,
+   "atkinson": 0.05167516026049024,
+   "wolfson": 0.13617347834498972,
+   "palma": 0.8657877465192597,
+   "schutz": 0.1950429517233115,
+   "S": 0.8518518518518519,
+   "S_p": 0.502
+  },
+  "sec": 24
+ },
+ {
+  "id": "polarization_ties_dropped",
+  "rc": 0,
+  "fail": [],
+  "tail": [
+   "96 passed, 2409 warnings in 11.34s"
+  ],
+  "headline": {
+   "gini": 0.2581130824882791,
+   "wcg_share": 0.20949899642006561,
+   "spatial_polarization": 1.1294434617185656,
+   "spatial_p": 0.103,
+   "theil": 0.10660832349588023,
+   "theil_between": 0.036358718879680466,
+   "theil_p": 0.028,
+   "atkinson": 0.05167516026049024,
+   "wolfson": 0.13617347834498972,
+   "palma": 0.8657877465192597,
+   "schutz": 0.1950429517233115,
+   "S": 0.8518518518518519,
+   "S_p": 0.018
+  },
+  "sec": 24
+ },
+ {
+  "id": "schutz_unsorted",
+  "rc": 0,
+  "fail": [],
+  "tail": [
+   "96 passed, 2409 warnings in 9.82s"
+  ],
+  "headline": {
+   "gini": 0.2581130824882791,
+   "wcg_share": 0.20949899642006561,
+   "spatial_polarization": 1.1294434617185656,
+   "spatial_p": 0.103,
+   "theil": 0.10660832349588023,
+   "theil_between": 0.036358718879680466,
+   "theil_p": 0.028,
+   "atkinson": 0.05167516026049024,
+   "wolfson": 0.13617347834498972,
+   "palma": 0.8657877465192597,
+   "schutz": -4.440892098500626e-16,
+   "S": 0.8518518518518519,
+   "S_p": 0.502
+  },
+  "sec": 20
+ }
+]

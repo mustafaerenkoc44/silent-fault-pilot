@@ -1,0 +1,310 @@
+[
+ {
+  "id": "none",
+  "rc": 0,
+  "fail": [],
+  "tail": [
+   "28 passed, 60 warnings in 44.74s"
+  ],
+  "headline": {
+   "blackouts_alpha": 2.2027433833721144,
+   "blackouts_xmin": 219733.76204559082,
+   "blackouts_tail": 59.0,
+   "blackouts_lognormal_R": -0.6893615460356148,
+   "blackouts_lognormal_p": 0.4868709109077177,
+   "blackouts_truncated_power_law_R": -0.6989584696938618,
+   "blackouts_truncated_power_law_p": 0.23707265441610204,
+   "blackouts_ccdf_mid": 0.4915254237288136,
+   "terrorism_alpha": 2.37204515192572,
+   "terrorism_xmin": 14.777677169447657,
+   "terrorism_tail": 408.0,
+   "terrorism_lognormal_R": -0.1722899652075185,
+   "terrorism_lognormal_p": 0.7657206693978839,
+   "terrorism_truncated_power_law_R": -0.07308417255862665,
+   "terrorism_truncated_power_law_p": 0.7022242517468757,
+   "terrorism_ccdf_mid": 0.125,
+   "capped_tail": 44.0,
+   "pdf_first_bin": 14.218009478672984
+  },
+  "sec": 57
+ },
+ {
+  "id": "cdf_unsorted",
+  "rc": 0,
+  "fail": [],
+  "tail": [
+   "28 passed, 60 warnings in 44.67s"
+  ],
+  "headline": {
+   "blackouts_alpha": 2.2027433833721144,
+   "blackouts_xmin": 219733.76204559082,
+   "blackouts_tail": 59.0,
+   "blackouts_lognormal_R": -0.6893615460356148,
+   "blackouts_lognormal_p": 0.4868709109077177,
+   "blackouts_truncated_power_law_R": -0.6989584696938618,
+   "blackouts_truncated_power_law_p": 0.23707265441610204,
+   "blackouts_ccdf_mid": 0.4915254237288136,
+   "terrorism_alpha": 2.37204515192572,
+   "terrorism_xmin": 14.777677169447657,
+   "terrorism_tail": 408.0,
+   "terrorism_lognormal_R": -0.1722899652075185,
+   "terrorism_lognormal_p": 0.7657206693978839,
+   "terrorism_truncated_power_law_R": -0.07308417255862665,
+   "terrorism_truncated_power_law_p": 0.7022242517468757,
+   "terrorism_ccdf_mid": 0.125,
+   "capped_tail": 44.0,
+   "pdf_first_bin": 14.218009478672984
+  },
+  "sec": 57
+ },
+ {
+  "id": "cdf_side",
+  "rc": 1,
+  "fail": [
+   "FAILED testing/test_reference_data.py::TestReferenceData::test_exponential - ..."
+  ],
+  "tail": [
+   "1 failed, 11 passed, 9 warnings in 29.35s"
+  ],
+  "headline": {
+   "blackouts_alpha": 2.2027433833721144,
+   "blackouts_xmin": 219733.76204559082,
+   "blackouts_tail": 59.0,
+   "blackouts_lognormal_R": -0.6893615460356148,
+   "blackouts_lognormal_p": 0.4868709109077177,
+   "blackouts_truncated_power_law_R": -0.6989584696938618,
+   "blackouts_truncated_power_law_p": 0.23707265441610204,
+   "blackouts_ccdf_mid": 0.47457627118644063,
+   "terrorism_alpha": 2.360425949285037,
+   "terrorism_xmin": 13.937341889339459,
+   "terrorism_tail": 440.0,
+   "terrorism_lognormal_R": -0.28859193271925054,
+   "terrorism_lognormal_p": 0.7018028367835845,
+   "terrorism_truncated_power_law_R": -0.10164606083997807,
+   "terrorism_truncated_power_law_p": 0.652076560537041,
+   "terrorism_ccdf_mid": 0.11136363636363633,
+   "capped_tail": 40.0,
+   "pdf_first_bin": 14.218009478672984
+  },
+  "sec": 41
+ },
+ {
+  "id": "lower_bound_exclusive",
+  "rc": 1,
+  "fail": [
+   "FAILED testing/test_lognormal.py::TestExternalLognormal::test_continuous - Va..."
+  ],
+  "tail": [
+   "1 failed, 1 warning in 5.02s"
+  ],
+  "headline": {
+   "error": "01/s/856163194367/scratchpad/dis/m_lower_bound_exclusive_3_t3wc40/powerlaw/distributions.py\", line 922, in compute_distance_metrics\n    CDF_diff = Theoretical_CDF - Actual_CDF\n               ~~~~~~~~~~~~~~~~^~~~~~~~~~~~\nValueError: operands could not be broadcast together with shapes (152,) (153,) \n"
+  },
+  "sec": 10
+ },
+ {
+  "id": "variance_not_centred",
+  "rc": 0,
+  "fail": [],
+  "tail": [
+   "28 passed, 61 warnings in 41.69s"
+  ],
+  "headline": {
+   "blackouts_alpha": 2.2027433833721144,
+   "blackouts_xmin": 219733.76204559082,
+   "blackouts_tail": 59.0,
+   "blackouts_lognormal_R": -0.6893615460356148,
+   "blackouts_lognormal_p": 0.4886465537926017,
+   "blackouts_truncated_power_law_R": -0.6989584696938618,
+   "blackouts_truncated_power_law_p": 0.23707265441610204,
+   "blackouts_ccdf_mid": 0.4915254237288136,
+   "terrorism_alpha": 2.37204515192572,
+   "terrorism_xmin": 14.777677169447657,
+   "terrorism_tail": 408.0,
+   "terrorism_lognormal_R": -0.1722899652075185,
+   "terrorism_lognormal_p": 0.765745412209943,
+   "terrorism_truncated_power_law_R": -0.07308417255862665,
+   "terrorism_truncated_power_law_p": 0.7022242517468757,
+   "terrorism_ccdf_mid": 0.125,
+   "capped_tail": 44.0,
+   "pdf_first_bin": 14.218009478672984
+  },
+  "sec": 52
+ },
+ {
+  "id": "nested_factor_two",
+  "rc": 0,
+  "fail": [],
+  "tail": [
+   "28 passed, 59 warnings in 40.15s"
+  ],
+  "headline": {
+   "blackouts_alpha": 2.2027433833721144,
+   "blackouts_xmin": 219733.76204559082,
+   "blackouts_tail": 59.0,
+   "blackouts_lognormal_R": -0.6893615460356148,
+   "blackouts_lognormal_p": 0.4868709109077177,
+   "blackouts_truncated_power_law_R": -0.6989584696938618,
+   "blackouts_truncated_power_law_p": 0.40313388496166,
+   "blackouts_ccdf_mid": 0.4915254237288136,
+   "terrorism_alpha": 2.37204515192572,
+   "terrorism_xmin": 14.777677169447657,
+   "terrorism_tail": 408.0,
+   "terrorism_lognormal_R": -0.1722899652075185,
+   "terrorism_lognormal_p": 0.7657206693978839,
+   "terrorism_truncated_power_law_R": -0.07308417255862665,
+   "terrorism_truncated_power_law_p": 0.7868980448663566,
+   "terrorism_ccdf_mid": 0.125,
+   "capped_tail": 44.0,
+   "pdf_first_bin": 14.218009478672984
+  },
+  "sec": 51
+ },
+ {
+  "id": "pdf_not_rescaled",
+  "rc": 0,
+  "fail": [],
+  "tail": [
+   "28 passed, 60 warnings in 40.04s"
+  ],
+  "headline": {
+   "blackouts_alpha": 2.2027433833721144,
+   "blackouts_xmin": 219733.76204559082,
+   "blackouts_tail": 59.0,
+   "blackouts_lognormal_R": -0.6893615460356148,
+   "blackouts_lognormal_p": 0.4868709109077177,
+   "blackouts_truncated_power_law_R": -0.6989584696938618,
+   "blackouts_truncated_power_law_p": 0.23707265441610204,
+   "blackouts_ccdf_mid": 0.4915254237288136,
+   "terrorism_alpha": 2.37204515192572,
+   "terrorism_xmin": 14.777677169447657,
+   "terrorism_tail": 408.0,
+   "terrorism_lognormal_R": -0.1722899652075185,
+   "terrorism_lognormal_p": 0.7657206693978839,
+   "terrorism_truncated_power_law_R": -0.07308417255862665,
+   "terrorism_truncated_power_law_p": 0.7022242517468757,
+   "terrorism_ccdf_mid": 0.125,
+   "capped_tail": 44.0,
+   "pdf_first_bin": 0.014218009478672985
+  },
+  "sec": 51
+ },
+ {
+  "id": "tail_excludes_boundary",
+  "rc": 1,
+  "fail": [
+   "FAILED testing/test_reference_data.py::TestReferenceData::test_exponential - ..."
+  ],
+  "tail": [
+   "1 failed, 11 passed, 6 warnings in 18.13s"
+  ],
+  "headline": {
+   "blackouts_alpha": 2.2027433833721144,
+   "blackouts_xmin": 219733.76204559082,
+   "blackouts_tail": 59.0,
+   "blackouts_lognormal_R": -0.6893615460356148,
+   "blackouts_lognormal_p": 0.4868709109077177,
+   "blackouts_truncated_power_law_R": -0.6989584696938618,
+   "blackouts_truncated_power_law_p": 0.23707265441610204,
+   "blackouts_ccdf_mid": 0.4915254237288136,
+   "terrorism_alpha": 2.37204515192572,
+   "terrorism_xmin": 14.777677169447657,
+   "terrorism_tail": 408.0,
+   "terrorism_lognormal_R": -0.1722899652075185,
+   "terrorism_lognormal_p": 0.7657206693978839,
+   "terrorism_truncated_power_law_R": -0.07308417255862665,
+   "terrorism_truncated_power_law_p": 0.7022242517468757,
+   "terrorism_ccdf_mid": 0.125,
+   "capped_tail": 44.0,
+   "pdf_first_bin": 14.218009478672984
+  },
+  "sec": 26
+ },
+ {
+  "id": "tail_ignores_above_max",
+  "rc": 0,
+  "fail": [],
+  "tail": [
+   "28 passed, 60 warnings in 28.90s"
+  ],
+  "headline": {
+   "blackouts_alpha": 2.2027433833721144,
+   "blackouts_xmin": 219733.76204559082,
+   "blackouts_tail": 59.0,
+   "blackouts_lognormal_R": -0.6893615460356148,
+   "blackouts_lognormal_p": 0.4868709109077177,
+   "blackouts_truncated_power_law_R": -0.6989584696938618,
+   "blackouts_truncated_power_law_p": 0.23707265441610204,
+   "blackouts_ccdf_mid": 0.4915254237288136,
+   "terrorism_alpha": 2.37204515192572,
+   "terrorism_xmin": 14.777677169447657,
+   "terrorism_tail": 408.0,
+   "terrorism_lognormal_R": -0.1722899652075185,
+   "terrorism_lognormal_p": 0.7657206693978839,
+   "terrorism_truncated_power_law_R": -0.07308417255862665,
+   "terrorism_truncated_power_law_p": 0.7022242517468757,
+   "terrorism_ccdf_mid": 0.125,
+   "capped_tail": 34.0,
+   "pdf_first_bin": 14.218009478672984
+  },
+  "sec": 36
+ },
+ {
+  "id": "invalid_fits_kept",
+  "rc": 0,
+  "fail": [],
+  "tail": [
+   "28 passed, 57 warnings in 28.80s"
+  ],
+  "headline": {
+   "blackouts_alpha": 2.2027433833721144,
+   "blackouts_xmin": 219733.76204559082,
+   "blackouts_tail": 59.0,
+   "blackouts_lognormal_R": -0.6893615460356148,
+   "blackouts_lognormal_p": 0.4868709109077177,
+   "blackouts_truncated_power_law_R": -0.6989584696938618,
+   "blackouts_truncated_power_law_p": 0.23707265441610204,
+   "blackouts_ccdf_mid": 0.4915254237288136,
+   "terrorism_alpha": 2.37204515192572,
+   "terrorism_xmin": 14.777677169447657,
+   "terrorism_tail": 408.0,
+   "terrorism_lognormal_R": -0.1722899652075185,
+   "terrorism_lognormal_p": 0.7657206693978839,
+   "terrorism_truncated_power_law_R": -0.07308417255862665,
+   "terrorism_truncated_power_law_p": 0.7022242517468757,
+   "terrorism_ccdf_mid": 0.125,
+   "capped_tail": 44.0,
+   "pdf_first_bin": 14.218009478672984
+  },
+  "sec": 36
+ },
+ {
+  "id": "discrete_half_shift",
+  "rc": 0,
+  "fail": [],
+  "tail": [
+   "28 passed, 61 warnings in 24.33s"
+  ],
+  "headline": {
+   "blackouts_alpha": 2.2027433833721144,
+   "blackouts_xmin": 219733.76204559082,
+   "blackouts_tail": 59.0,
+   "blackouts_lognormal_R": -0.6893615460356148,
+   "blackouts_lognormal_p": 0.4868709109077177,
+   "blackouts_truncated_power_law_R": -0.6989584696938618,
+   "blackouts_truncated_power_law_p": 0.23707265441610204,
+   "blackouts_ccdf_mid": 0.4915254237288136,
+   "terrorism_alpha": 2.44005374715168,
+   "terrorism_xmin": 14.777677169447657,
+   "terrorism_tail": 408.0,
+   "terrorism_lognormal_R": -0.6359635239600561,
+   "terrorism_lognormal_p": 0.5755192203618875,
+   "terrorism_truncated_power_law_R": -0.5367577313111322,
+   "terrorism_truncated_power_law_p": 0.3001527340263458,
+   "terrorism_ccdf_mid": 0.125,
+   "capped_tail": 44.0,
+   "pdf_first_bin": 14.218009478672984
+  },
+  "sec": 32
+ }
+]

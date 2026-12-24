@@ -1,0 +1,1626 @@
+[
+ {
+  "id": "none",
+  "test": "test_rng_bounds_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 5
+ },
+ {
+  "id": "cdf_unsorted",
+  "test": "test_rng_bounds_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 5
+ },
+ {
+  "id": "variance_not_centred",
+  "test": "test_rng_bounds_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 5
+ },
+ {
+  "id": "nested_factor_two",
+  "test": "test_rng_bounds_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 5
+ },
+ {
+  "id": "pdf_not_rescaled",
+  "test": "test_rng_bounds_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 5
+ },
+ {
+  "id": "tail_ignores_above_max",
+  "test": "test_rng_bounds_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 5
+ },
+ {
+  "id": "invalid_fits_kept",
+  "test": "test_rng_bounds_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 5
+ },
+ {
+  "id": "discrete_half_shift",
+  "test": "test_rng_bounds_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "none",
+  "test": "test_rng_bounds_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 57
+ },
+ {
+  "id": "cdf_unsorted",
+  "test": "test_rng_bounds_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 56
+ },
+ {
+  "id": "variance_not_centred",
+  "test": "test_rng_bounds_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 56
+ },
+ {
+  "id": "nested_factor_two",
+  "test": "test_rng_bounds_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 57
+ },
+ {
+  "id": "pdf_not_rescaled",
+  "test": "test_rng_bounds_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 57
+ },
+ {
+  "id": "tail_ignores_above_max",
+  "test": "test_rng_bounds_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 57
+ },
+ {
+  "id": "invalid_fits_kept",
+  "test": "test_rng_bounds_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 59
+ },
+ {
+  "id": "discrete_half_shift",
+  "test": "test_rng_bounds_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 58
+ },
+ {
+  "id": "none",
+  "test": "test_rng_lower_bound_power_law_alpha_0p5_to_0p9",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "cdf_unsorted",
+  "test": "test_rng_lower_bound_power_law_alpha_0p5_to_0p9",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "variance_not_centred",
+  "test": "test_rng_lower_bound_power_law_alpha_0p5_to_0p9",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "nested_factor_two",
+  "test": "test_rng_lower_bound_power_law_alpha_0p5_to_0p9",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "pdf_not_rescaled",
+  "test": "test_rng_lower_bound_power_law_alpha_0p5_to_0p9",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "tail_ignores_above_max",
+  "test": "test_rng_lower_bound_power_law_alpha_0p5_to_0p9",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "invalid_fits_kept",
+  "test": "test_rng_lower_bound_power_law_alpha_0p5_to_0p9",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "discrete_half_shift",
+  "test": "test_rng_lower_bound_power_law_alpha_0p5_to_0p9",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "none",
+  "test": "test_rng_lower_bound_power_law_alpha_1p1_to_2p5",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "cdf_unsorted",
+  "test": "test_rng_lower_bound_power_law_alpha_1p1_to_2p5",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "variance_not_centred",
+  "test": "test_rng_lower_bound_power_law_alpha_1p1_to_2p5",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "nested_factor_two",
+  "test": "test_rng_lower_bound_power_law_alpha_1p1_to_2p5",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "pdf_not_rescaled",
+  "test": "test_rng_lower_bound_power_law_alpha_1p1_to_2p5",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "tail_ignores_above_max",
+  "test": "test_rng_lower_bound_power_law_alpha_1p1_to_2p5",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "invalid_fits_kept",
+  "test": "test_rng_lower_bound_power_law_alpha_1p1_to_2p5",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "discrete_half_shift",
+  "test": "test_rng_lower_bound_power_law_alpha_1p1_to_2p5",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "none",
+  "test": "test_rng_size",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "cdf_unsorted",
+  "test": "test_rng_size",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "variance_not_centred",
+  "test": "test_rng_size",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "nested_factor_two",
+  "test": "test_rng_size",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "pdf_not_rescaled",
+  "test": "test_rng_size",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "tail_ignores_above_max",
+  "test": "test_rng_size",
+  "rc": 0,
+  "err": [],
+  "sec": 3
+ },
+ {
+  "id": "invalid_fits_kept",
+  "test": "test_rng_size",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "discrete_half_shift",
+  "test": "test_rng_size",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "none",
+  "test": "test_rng_upper_bound_power_law_alpha_0p5_to_0p9",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "cdf_unsorted",
+  "test": "test_rng_upper_bound_power_law_alpha_0p5_to_0p9",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "variance_not_centred",
+  "test": "test_rng_upper_bound_power_law_alpha_0p5_to_0p9",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "nested_factor_two",
+  "test": "test_rng_upper_bound_power_law_alpha_0p5_to_0p9",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "pdf_not_rescaled",
+  "test": "test_rng_upper_bound_power_law_alpha_0p5_to_0p9",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "tail_ignores_above_max",
+  "test": "test_rng_upper_bound_power_law_alpha_0p5_to_0p9",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "invalid_fits_kept",
+  "test": "test_rng_upper_bound_power_law_alpha_0p5_to_0p9",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "discrete_half_shift",
+  "test": "test_rng_upper_bound_power_law_alpha_0p5_to_0p9",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "none",
+  "test": "test_rng_upper_bound_power_law_alpha_1p1_to_2p5",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "cdf_unsorted",
+  "test": "test_rng_upper_bound_power_law_alpha_1p1_to_2p5",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "variance_not_centred",
+  "test": "test_rng_upper_bound_power_law_alpha_1p1_to_2p5",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "nested_factor_two",
+  "test": "test_rng_upper_bound_power_law_alpha_1p1_to_2p5",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "pdf_not_rescaled",
+  "test": "test_rng_upper_bound_power_law_alpha_1p1_to_2p5",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "tail_ignores_above_max",
+  "test": "test_rng_upper_bound_power_law_alpha_1p1_to_2p5",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "invalid_fits_kept",
+  "test": "test_rng_upper_bound_power_law_alpha_1p1_to_2p5",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "discrete_half_shift",
+  "test": "test_rng_upper_bound_power_law_alpha_1p1_to_2p5",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "none",
+  "test": "test_power_law_1p0_to_1p5_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "cdf_unsorted",
+  "test": "test_power_law_1p0_to_1p5_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "variance_not_centred",
+  "test": "test_power_law_1p0_to_1p5_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "nested_factor_two",
+  "test": "test_power_law_1p0_to_1p5_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "pdf_not_rescaled",
+  "test": "test_power_law_1p0_to_1p5_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "tail_ignores_above_max",
+  "test": "test_power_law_1p0_to_1p5_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "invalid_fits_kept",
+  "test": "test_power_law_1p0_to_1p5_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "discrete_half_shift",
+  "test": "test_power_law_1p0_to_1p5_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "none",
+  "test": "test_power_law_1p0_to_1p5_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 13
+ },
+ {
+  "id": "cdf_unsorted",
+  "test": "test_power_law_1p0_to_1p5_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 13
+ },
+ {
+  "id": "variance_not_centred",
+  "test": "test_power_law_1p0_to_1p5_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 13
+ },
+ {
+  "id": "nested_factor_two",
+  "test": "test_power_law_1p0_to_1p5_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 13
+ },
+ {
+  "id": "pdf_not_rescaled",
+  "test": "test_power_law_1p0_to_1p5_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 13
+ },
+ {
+  "id": "tail_ignores_above_max",
+  "test": "test_power_law_1p0_to_1p5_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 13
+ },
+ {
+  "id": "invalid_fits_kept",
+  "test": "test_power_law_1p0_to_1p5_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 13
+ },
+ {
+  "id": "discrete_half_shift",
+  "test": "test_power_law_1p0_to_1p5_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 13
+ },
+ {
+  "id": "none",
+  "test": "test_power_law_1p5_to_2p5_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "cdf_unsorted",
+  "test": "test_power_law_1p5_to_2p5_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "variance_not_centred",
+  "test": "test_power_law_1p5_to_2p5_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "nested_factor_two",
+  "test": "test_power_law_1p5_to_2p5_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "pdf_not_rescaled",
+  "test": "test_power_law_1p5_to_2p5_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "tail_ignores_above_max",
+  "test": "test_power_law_1p5_to_2p5_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "invalid_fits_kept",
+  "test": "test_power_law_1p5_to_2p5_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "discrete_half_shift",
+  "test": "test_power_law_1p5_to_2p5_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "none",
+  "test": "test_power_law_1p5_to_2p5_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 9
+ },
+ {
+  "id": "cdf_unsorted",
+  "test": "test_power_law_1p5_to_2p5_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 10
+ },
+ {
+  "id": "variance_not_centred",
+  "test": "test_power_law_1p5_to_2p5_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 10
+ },
+ {
+  "id": "nested_factor_two",
+  "test": "test_power_law_1p5_to_2p5_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 10
+ },
+ {
+  "id": "pdf_not_rescaled",
+  "test": "test_power_law_1p5_to_2p5_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 10
+ },
+ {
+  "id": "tail_ignores_above_max",
+  "test": "test_power_law_1p5_to_2p5_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 10
+ },
+ {
+  "id": "invalid_fits_kept",
+  "test": "test_power_law_1p5_to_2p5_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 9
+ },
+ {
+  "id": "discrete_half_shift",
+  "test": "test_power_law_1p5_to_2p5_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 9
+ },
+ {
+  "id": "none",
+  "test": "test_power_law_2p5_to_3p0_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "cdf_unsorted",
+  "test": "test_power_law_2p5_to_3p0_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "variance_not_centred",
+  "test": "test_power_law_2p5_to_3p0_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "nested_factor_two",
+  "test": "test_power_law_2p5_to_3p0_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "pdf_not_rescaled",
+  "test": "test_power_law_2p5_to_3p0_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 3
+ },
+ {
+  "id": "tail_ignores_above_max",
+  "test": "test_power_law_2p5_to_3p0_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 3
+ },
+ {
+  "id": "invalid_fits_kept",
+  "test": "test_power_law_2p5_to_3p0_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 3
+ },
+ {
+  "id": "discrete_half_shift",
+  "test": "test_power_law_2p5_to_3p0_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 3
+ },
+ {
+  "id": "none",
+  "test": "test_power_law_2p5_to_3p0_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 7
+ },
+ {
+  "id": "cdf_unsorted",
+  "test": "test_power_law_2p5_to_3p0_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 7
+ },
+ {
+  "id": "variance_not_centred",
+  "test": "test_power_law_2p5_to_3p0_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 7
+ },
+ {
+  "id": "nested_factor_two",
+  "test": "test_power_law_2p5_to_3p0_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 7
+ },
+ {
+  "id": "pdf_not_rescaled",
+  "test": "test_power_law_2p5_to_3p0_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 7
+ },
+ {
+  "id": "tail_ignores_above_max",
+  "test": "test_power_law_2p5_to_3p0_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 7
+ },
+ {
+  "id": "invalid_fits_kept",
+  "test": "test_power_law_2p5_to_3p0_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 8
+ },
+ {
+  "id": "discrete_half_shift",
+  "test": "test_power_law_2p5_to_3p0_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 8
+ },
+ {
+  "id": "none",
+  "test": "test_exponential_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "cdf_unsorted",
+  "test": "test_exponential_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "variance_not_centred",
+  "test": "test_exponential_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "nested_factor_two",
+  "test": "test_exponential_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "pdf_not_rescaled",
+  "test": "test_exponential_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "tail_ignores_above_max",
+  "test": "test_exponential_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "invalid_fits_kept",
+  "test": "test_exponential_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "discrete_half_shift",
+  "test": "test_exponential_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "none",
+  "test": "test_exponential_continuous_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "cdf_unsorted",
+  "test": "test_exponential_continuous_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "variance_not_centred",
+  "test": "test_exponential_continuous_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "nested_factor_two",
+  "test": "test_exponential_continuous_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "pdf_not_rescaled",
+  "test": "test_exponential_continuous_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "tail_ignores_above_max",
+  "test": "test_exponential_continuous_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "invalid_fits_kept",
+  "test": "test_exponential_continuous_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "discrete_half_shift",
+  "test": "test_exponential_continuous_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "none",
+  "test": "test_exponential_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 10
+ },
+ {
+  "id": "cdf_unsorted",
+  "test": "test_exponential_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 10
+ },
+ {
+  "id": "variance_not_centred",
+  "test": "test_exponential_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 10
+ },
+ {
+  "id": "nested_factor_two",
+  "test": "test_exponential_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 10
+ },
+ {
+  "id": "pdf_not_rescaled",
+  "test": "test_exponential_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 10
+ },
+ {
+  "id": "tail_ignores_above_max",
+  "test": "test_exponential_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 10
+ },
+ {
+  "id": "invalid_fits_kept",
+  "test": "test_exponential_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 12
+ },
+ {
+  "id": "discrete_half_shift",
+  "test": "test_exponential_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 12
+ },
+ {
+  "id": "none",
+  "test": "test_exponential_discrete_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 12
+ },
+ {
+  "id": "cdf_unsorted",
+  "test": "test_exponential_discrete_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 12
+ },
+ {
+  "id": "variance_not_centred",
+  "test": "test_exponential_discrete_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 12
+ },
+ {
+  "id": "nested_factor_two",
+  "test": "test_exponential_discrete_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 12
+ },
+ {
+  "id": "pdf_not_rescaled",
+  "test": "test_exponential_discrete_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 11
+ },
+ {
+  "id": "tail_ignores_above_max",
+  "test": "test_exponential_discrete_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 11
+ },
+ {
+  "id": "invalid_fits_kept",
+  "test": "test_exponential_discrete_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 11
+ },
+ {
+  "id": "discrete_half_shift",
+  "test": "test_exponential_discrete_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 11
+ },
+ {
+  "id": "none",
+  "test": "test_stretched_exponential_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "cdf_unsorted",
+  "test": "test_stretched_exponential_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "variance_not_centred",
+  "test": "test_stretched_exponential_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "nested_factor_two",
+  "test": "test_stretched_exponential_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "pdf_not_rescaled",
+  "test": "test_stretched_exponential_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "tail_ignores_above_max",
+  "test": "test_stretched_exponential_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "invalid_fits_kept",
+  "test": "test_stretched_exponential_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "discrete_half_shift",
+  "test": "test_stretched_exponential_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "none",
+  "test": "test_stretched_exponential_continuous_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "cdf_unsorted",
+  "test": "test_stretched_exponential_continuous_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "variance_not_centred",
+  "test": "test_stretched_exponential_continuous_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "nested_factor_two",
+  "test": "test_stretched_exponential_continuous_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "pdf_not_rescaled",
+  "test": "test_stretched_exponential_continuous_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "tail_ignores_above_max",
+  "test": "test_stretched_exponential_continuous_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "invalid_fits_kept",
+  "test": "test_stretched_exponential_continuous_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "discrete_half_shift",
+  "test": "test_stretched_exponential_continuous_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "none",
+  "test": "test_stretched_exponential_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 29
+ },
+ {
+  "id": "cdf_unsorted",
+  "test": "test_stretched_exponential_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 29
+ },
+ {
+  "id": "variance_not_centred",
+  "test": "test_stretched_exponential_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 29
+ },
+ {
+  "id": "nested_factor_two",
+  "test": "test_stretched_exponential_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 28
+ },
+ {
+  "id": "pdf_not_rescaled",
+  "test": "test_stretched_exponential_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 28
+ },
+ {
+  "id": "tail_ignores_above_max",
+  "test": "test_stretched_exponential_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 29
+ },
+ {
+  "id": "invalid_fits_kept",
+  "test": "test_stretched_exponential_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 26
+ },
+ {
+  "id": "discrete_half_shift",
+  "test": "test_stretched_exponential_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 26
+ },
+ {
+  "id": "none",
+  "test": "test_stretched_exponential_discrete_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 27
+ },
+ {
+  "id": "cdf_unsorted",
+  "test": "test_stretched_exponential_discrete_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 27
+ },
+ {
+  "id": "variance_not_centred",
+  "test": "test_stretched_exponential_discrete_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 27
+ },
+ {
+  "id": "nested_factor_two",
+  "test": "test_stretched_exponential_discrete_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 27
+ },
+ {
+  "id": "pdf_not_rescaled",
+  "test": "test_stretched_exponential_discrete_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 29
+ },
+ {
+  "id": "tail_ignores_above_max",
+  "test": "test_stretched_exponential_discrete_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 28
+ },
+ {
+  "id": "invalid_fits_kept",
+  "test": "test_stretched_exponential_discrete_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 29
+ },
+ {
+  "id": "discrete_half_shift",
+  "test": "test_stretched_exponential_discrete_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 28
+ },
+ {
+  "id": "none",
+  "test": "test_truncated_power_law_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 21
+ },
+ {
+  "id": "cdf_unsorted",
+  "test": "test_truncated_power_law_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 19
+ },
+ {
+  "id": "variance_not_centred",
+  "test": "test_truncated_power_law_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 25
+ },
+ {
+  "id": "nested_factor_two",
+  "test": "test_truncated_power_law_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 22
+ },
+ {
+  "id": "pdf_not_rescaled",
+  "test": "test_truncated_power_law_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 21
+ },
+ {
+  "id": "tail_ignores_above_max",
+  "test": "test_truncated_power_law_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 23
+ },
+ {
+  "id": "invalid_fits_kept",
+  "test": "test_truncated_power_law_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 24
+ },
+ {
+  "id": "discrete_half_shift",
+  "test": "test_truncated_power_law_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 22
+ },
+ {
+  "id": "none",
+  "test": "test_truncated_power_law_continuous_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 23
+ },
+ {
+  "id": "cdf_unsorted",
+  "test": "test_truncated_power_law_continuous_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 22
+ },
+ {
+  "id": "variance_not_centred",
+  "test": "test_truncated_power_law_continuous_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 22
+ },
+ {
+  "id": "nested_factor_two",
+  "test": "test_truncated_power_law_continuous_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 24
+ },
+ {
+  "id": "pdf_not_rescaled",
+  "test": "test_truncated_power_law_continuous_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 23
+ },
+ {
+  "id": "tail_ignores_above_max",
+  "test": "test_truncated_power_law_continuous_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 21
+ },
+ {
+  "id": "invalid_fits_kept",
+  "test": "test_truncated_power_law_continuous_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 22
+ },
+ {
+  "id": "discrete_half_shift",
+  "test": "test_truncated_power_law_continuous_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 21
+ },
+ {
+  "id": "none",
+  "test": "test_truncated_power_law_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 231
+ },
+ {
+  "id": "cdf_unsorted",
+  "test": "test_truncated_power_law_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 226
+ },
+ {
+  "id": "variance_not_centred",
+  "test": "test_truncated_power_law_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 231
+ },
+ {
+  "id": "nested_factor_two",
+  "test": "test_truncated_power_law_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 228
+ },
+ {
+  "id": "pdf_not_rescaled",
+  "test": "test_truncated_power_law_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 228
+ },
+ {
+  "id": "tail_ignores_above_max",
+  "test": "test_truncated_power_law_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 227
+ },
+ {
+  "id": "invalid_fits_kept",
+  "test": "test_truncated_power_law_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 211
+ },
+ {
+  "id": "discrete_half_shift",
+  "test": "test_truncated_power_law_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 209
+ },
+ {
+  "id": "none",
+  "test": "test_truncated_power_law_discrete_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 220
+ },
+ {
+  "id": "cdf_unsorted",
+  "test": "test_truncated_power_law_discrete_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 225
+ },
+ {
+  "id": "variance_not_centred",
+  "test": "test_truncated_power_law_discrete_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 219
+ },
+ {
+  "id": "nested_factor_two",
+  "test": "test_truncated_power_law_discrete_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 221
+ },
+ {
+  "id": "pdf_not_rescaled",
+  "test": "test_truncated_power_law_discrete_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 226
+ },
+ {
+  "id": "tail_ignores_above_max",
+  "test": "test_truncated_power_law_discrete_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 224
+ },
+ {
+  "id": "invalid_fits_kept",
+  "test": "test_truncated_power_law_discrete_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 217
+ },
+ {
+  "id": "discrete_half_shift",
+  "test": "test_truncated_power_law_discrete_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 214
+ },
+ {
+  "id": "none",
+  "test": "test_lognormal_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 3
+ },
+ {
+  "id": "cdf_unsorted",
+  "test": "test_lognormal_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 3
+ },
+ {
+  "id": "variance_not_centred",
+  "test": "test_lognormal_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 3
+ },
+ {
+  "id": "nested_factor_two",
+  "test": "test_lognormal_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 3
+ },
+ {
+  "id": "pdf_not_rescaled",
+  "test": "test_lognormal_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 3
+ },
+ {
+  "id": "tail_ignores_above_max",
+  "test": "test_lognormal_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 3
+ },
+ {
+  "id": "invalid_fits_kept",
+  "test": "test_lognormal_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 3
+ },
+ {
+  "id": "discrete_half_shift",
+  "test": "test_lognormal_continuous",
+  "rc": 0,
+  "err": [],
+  "sec": 3
+ },
+ {
+  "id": "none",
+  "test": "test_lognormal_continuous_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 3
+ },
+ {
+  "id": "cdf_unsorted",
+  "test": "test_lognormal_continuous_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 3
+ },
+ {
+  "id": "variance_not_centred",
+  "test": "test_lognormal_continuous_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 3
+ },
+ {
+  "id": "nested_factor_two",
+  "test": "test_lognormal_continuous_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 3
+ },
+ {
+  "id": "pdf_not_rescaled",
+  "test": "test_lognormal_continuous_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 3
+ },
+ {
+  "id": "tail_ignores_above_max",
+  "test": "test_lognormal_continuous_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 3
+ },
+ {
+  "id": "invalid_fits_kept",
+  "test": "test_lognormal_continuous_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 3
+ },
+ {
+  "id": "discrete_half_shift",
+  "test": "test_lognormal_continuous_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 4
+ },
+ {
+  "id": "none",
+  "test": "test_lognormal_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 9
+ },
+ {
+  "id": "cdf_unsorted",
+  "test": "test_lognormal_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 9
+ },
+ {
+  "id": "variance_not_centred",
+  "test": "test_lognormal_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 9
+ },
+ {
+  "id": "nested_factor_two",
+  "test": "test_lognormal_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 9
+ },
+ {
+  "id": "pdf_not_rescaled",
+  "test": "test_lognormal_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 10
+ },
+ {
+  "id": "tail_ignores_above_max",
+  "test": "test_lognormal_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 9
+ },
+ {
+  "id": "invalid_fits_kept",
+  "test": "test_lognormal_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 9
+ },
+ {
+  "id": "discrete_half_shift",
+  "test": "test_lognormal_discrete",
+  "rc": 0,
+  "err": [],
+  "sec": 9
+ },
+ {
+  "id": "none",
+  "test": "test_lognormal_discrete_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 10
+ },
+ {
+  "id": "cdf_unsorted",
+  "test": "test_lognormal_discrete_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 10
+ },
+ {
+  "id": "variance_not_centred",
+  "test": "test_lognormal_discrete_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 10
+ },
+ {
+  "id": "nested_factor_two",
+  "test": "test_lognormal_discrete_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 11
+ },
+ {
+  "id": "pdf_not_rescaled",
+  "test": "test_lognormal_discrete_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 10
+ },
+ {
+  "id": "tail_ignores_above_max",
+  "test": "test_lognormal_discrete_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 10
+ },
+ {
+  "id": "invalid_fits_kept",
+  "test": "test_lognormal_discrete_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 10
+ },
+ {
+  "id": "discrete_half_shift",
+  "test": "test_lognormal_discrete_xmax",
+  "rc": 0,
+  "err": [],
+  "sec": 10
+ }
+]
